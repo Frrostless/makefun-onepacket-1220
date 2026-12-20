@@ -1,11 +1,11 @@
-"""One Packet, One Genius Upgrade entry, v3: kimchi cheese cluster."""
+"""One Packet, One Genius Upgrade entry, v4: scallion oil technique cluster."""
 
 import os
 
 ENTRY = (
-    "Stir chopped kimchi and a slice of American cheese into the boiling "
-    "noodles for 30 seconds, so the broth turns tangy, spicy and creamy, "
-    "clinging to each strand."
+    "Pour 2 tablespoons of smoking-hot oil over scallions, garlic and the "
+    "seasoning packet in your bowl, then add noodles and broth for an "
+    "instant fragrant scallion oil."
 )
 
 
