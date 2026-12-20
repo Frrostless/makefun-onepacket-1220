@@ -1,11 +1,11 @@
-"""One Packet, One Genius Upgrade entry, v4: scallion oil technique cluster."""
+"""One Packet, One Genius Upgrade entry, v5 champion: chili crisp peanut sauce."""
 
 import os
 
 ENTRY = (
-    "Pour 2 tablespoons of smoking-hot oil over scallions, garlic and the "
-    "seasoning packet in your bowl, then add noodles and broth for an "
-    "instant fragrant scallion oil."
+    "Toss drained noodles through 1 tablespoon each of peanut butter and "
+    "chili crisp loosened with 2 tablespoons of hot noodle water and black "
+    "vinegar until glossy, nutty and tingling."
 )
 
 
