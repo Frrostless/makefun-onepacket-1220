@@ -1,11 +1,11 @@
-"""One Packet, One Genius Upgrade entry, v1: jammy egg cluster."""
+"""One Packet, One Genius Upgrade entry, v2: miso butter cluster."""
 
 import os
 
 ENTRY = (
-    "Crack an egg into the simmering broth for the last 90 seconds and break "
-    "the jammy yolk over the noodles, so it melts into the soup as a rich, "
-    "golden sauce that coats every bite."
+    "Whisk a knob of butter and a teaspoon of white miso into the hot broth "
+    "off the heat, turning thin packet soup silky, savoury and faintly "
+    "sweet, like a tonkotsu shortcut."
 )
 
 
