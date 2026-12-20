@@ -1,11 +1,11 @@
-"""One Packet, One Genius Upgrade entry, v2: miso butter cluster."""
+"""One Packet, One Genius Upgrade entry, v3: kimchi cheese cluster."""
 
 import os
 
 ENTRY = (
-    "Whisk a knob of butter and a teaspoon of white miso into the hot broth "
-    "off the heat, turning thin packet soup silky, savoury and faintly "
-    "sweet, like a tonkotsu shortcut."
+    "Stir chopped kimchi and a slice of American cheese into the boiling "
+    "noodles for 30 seconds, so the broth turns tangy, spicy and creamy, "
+    "clinging to each strand."
 )
 
 
