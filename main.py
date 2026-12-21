@@ -1,11 +1,16 @@
-"""One Packet, One Genius Upgrade entry, v5 champion: chili crisp peanut sauce."""
+"""One Packet, One Genius Upgrade entry, v6 challenger: brick-red tomato-butter noodles.
+
+Orthogonal to the crowded miso / chili crisp / carbonara / peanut satay
+clusters and to v1-v5: the genius move is a technique, frying tomato paste
+in butter until brick-red so it turns jammy and deeply savory.
+"""
 
 import os
 
 ENTRY = (
-    "Toss drained noodles through 1 tablespoon each of peanut butter and "
-    "chili crisp loosened with 2 tablespoons of hot noodle water and black "
-    "vinegar until glossy, nutty and tingling."
+    "Fry 2 tablespoons tomato paste in 1 tablespoon butter until brick-red, "
+    "whisk in seasoning and 1/4 cup noodle water, then toss noodles until "
+    "glossy, jammy and deeply savory."
 )
 
 
